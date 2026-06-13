@@ -1,0 +1,54 @@
+#main {
+    display: flex;
+    flex-direction: column;
+    height: 95vh;
+    justify-content: center;
+    align-items: center;
+}
+
+#header_group {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+    padding: 20px;
+    font-size: 20px;
+}
+
+#header_group h1, p {
+    margin: 0;
+}
+
+#login_form {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    background-color: black;
+    padding: 30px;
+    color: white;
+    height: 40%;
+    width: 30%;
+    justify-content: center;
+    margin-top: 100px;
+    text-align: center;
+}
+
+.form_group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 20px;
+    margin-left: 25%;
+    width: 50%;
+    text-align: left;
+}
+
+#submit_btn_grp {
+    width: 20%;
+    margin-top: 10px;
+}
+
+#submit_btn {
+    padding: 10px 15px;
+    font-size: 18px;
+}
